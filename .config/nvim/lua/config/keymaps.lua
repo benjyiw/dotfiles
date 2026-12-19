@@ -8,3 +8,7 @@ vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
 
 -- yank to system clipboard
 vim.keymap.set({ "n", "x" }, "Y", '"+y', { desc = "Yank to system clipboard" })
+
+-- center search results
+vim.keymap.set("n", "n", "'Nn'[v:searchforward].'zzzv'", { expr = true, desc = "Next Search Result" })
+vim.keymap.set("n", "N", "'nN'[v:searchforward].'zzzv'", { expr = true, desc = "Prev Search Result" })

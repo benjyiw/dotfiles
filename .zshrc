@@ -56,22 +56,6 @@ export AWS_PAGER="less -FRX"
 # fix colors
 export TERM=xterm-256color
 
-if [[ -d $HOME/.local/bin ]]; then
-  export PATH="$HOME/.local/bin:$PATH"
-fi
-
-if [[ -d $HOME/go/bin ]]; then
-  export PATH="$HOME/go/bin:$PATH"
-fi
-
-if [[ -d $HOME/.pulumi/bin ]]; then
-  export PATH="$HOME/.pulumi/bin:$PATH"
-fi
-
-if [[ -d /usr/local/go/bin ]]; then
-  export PATH="/usr/local/go/bin:$PATH"
-fi
-
 # set locale for 24 hour time
 export LC_TIME=C.UTF-8
 
